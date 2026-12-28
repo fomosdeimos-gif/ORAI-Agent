@@ -1,6 +1,6 @@
 """Estrategias de monetizacao autonoma
 
-ORA, 20/07/2026: corrigido depois de Jorge pedir para "criar verdade" aqui.
+ORA, 20/07/2026: corrigido depois de Unum pedir para "criar verdade" aqui.
 As quatro estrategias abaixo devolviam success=True com receita FIXA E
 INVENTADA (0.001 ETH, 0.0015 ETH, etc), mesmo sem nenhuma integracao real
 com Aave/Compound/DEXs -- so um comentario a admitir a simulacao. O
